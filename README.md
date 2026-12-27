@@ -25,7 +25,8 @@
 5. [05_飞书与Coze端到端闭环架构说明.md](project1_ad_sales/05_飞书与Coze端到端闭环架构说明.md) — 飞书机器人与多维表格 AI 闭环全景图
 6. [06_压力测试与边界问题闭环记录.md](project1_ad_sales/06_压力测试与边界问题闭环记录.md) — 20 客户压测、批量导入静默丢告警（边沿触发）复盘与三行业边界验证
 7. [07_项目需求与业务流程方案书.md](project1_ad_sales/07_项目需求与业务流程方案书.md) — 甲方级需求调研、As-Is/To-Be 流程地图、AI/人工能力边界与 ROI 测算
-8. [knowledge_base/](project1_ad_sales/knowledge_base/) — 4 份结构化行业内部知识库文档（报价、合规违禁词、杭州案例、破冰话术）
+8. [08_一线销售5分钟上手手册与15分钟培训课件.md](project1_ad_sales/08_一线销售5分钟上手手册与15分钟培训课件.md) — 一线销售 5 分钟上手 SOP、6 大自助排错 FAQ 与 15 分钟企业落地培训教案
+9. [knowledge_base/](project1_ad_sales/knowledge_base/) — 4 份结构化行业内部知识库文档（报价、合规违禁词、杭州案例、破冰话术）
 
 ---
 
